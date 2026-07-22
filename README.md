@@ -1,0 +1,2 @@
+# Filename Creation in Trademark Database Automation
+This code reads elements from the GUI of a commercial trademark database and displays them in a format which follows the firm's document naming convention. The user selects and copies the displayed text when saving documents downloaded from the USPTO, only needing to type the document title at the underscore in the filename. This enables faster and more accurate saving of documents. Code is added with the TamperMonkey browser extension. Sample output: AWESOME SOFTWARE, GREAT JOB! Classes 9, 42 - US - _ 07222026 
